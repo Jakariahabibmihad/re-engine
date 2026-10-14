@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: re-engine
+Version: 0.1.0
+Summary: Personal reverse-engineering assistant (radare2 + local AI)
+Requires-Python: >=3.10
+Requires-Dist: r2pipe
+Requires-Dist: textual

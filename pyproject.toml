@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "re-engine"
+version = "0.1.0"
+description = "Personal reverse-engineering assistant (radare2 + local AI)"
+requires-python = ">=3.10"
+dependencies = [
+    "r2pipe",
+    "textual",
+]
+
+[project.scripts]
+om = "re_engine.main:main"
+
+[tool.setuptools]
+packages = ["re_engine"]
